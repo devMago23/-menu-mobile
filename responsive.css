@@ -1,0 +1,63 @@
+@media (max-width: 650px) {
+    .itens{
+        display:none;
+    }
+    .menu-mobile{
+        display: block;
+        position: fixed;
+        flex-direction: column;
+        align-items: center;
+        top: 0;
+        right:0;
+        height: 100%;
+        width: 0%;
+        background-color: rgb(42, 37, 61);
+        transition: 0.6s;  
+    } 
+    .ativa{
+        width: 60%;
+    }
+
+    .itens-ul-mobile li{
+        list-style: none;
+        padding: 20px 20px; 
+        gap: 10px;
+        font-size: 20px;
+        letter-spacing: 2px;
+        text-align: center;
+        transition: 0.5s;
+    }
+    .itens-ul-mobile a{
+        text-decoration: none;
+        color: #d9e1e8;
+    }
+    
+    .itens-ul-mobile li:hover{
+        background: #4a5992;
+        display: block;
+    }
+    
+
+    .open-btn:hover{
+        color: #2c9a5c;
+    }
+    .close-btn:hover{
+        color: #b70909;
+        transition: 0.5;
+    }
+    .open-btn,
+    .close-btn{
+        font-size: 25px;
+        background: none;
+        border: none;
+        color: #d9e1e8;
+        cursor: pointer;
+        padding: 20px 20px;  
+    }
+
+    .open-btn{
+        display: block;
+        
+    }
+}
+

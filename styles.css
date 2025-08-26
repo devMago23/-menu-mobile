@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.nav-bar{
+    background-color: #353149;
+    align-items: center;
+    justify-content: space-between; 
+    display: flex;
+    padding: 1rem 2rem;
+    letter-spacing: 2px;
+}
+
+.logo{
+  color: rgb(199, 216, 230);
+  text-shadow: 3px 3px #6a5ea5;
+  font-size: 25px;
+}
+
+
+.itens,
+.itens-ul{
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    margin-top: 5px;
+
+}
+
+
+
+.itens a{
+    color: #d9e1e8;
+    text-decoration: none;
+}
+
+.itens li{
+    font-size: 21px;
+}
+
+.login-btn{
+    background: #31b25e;
+    padding: 10px 10px;
+    border-radius: 5px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+.login-btn:hover{
+    background: #198b45;
+}
+
+.menu-mobile{
+    display: none;
+}
+
+.open-btn{
+    display: none;
+}
+
+
+/* .menu-mobile{
+    position: fixed;
+    flex-direction: column;
+    align-items: center;
+    top: 0;
+    right:0;
+    height: 100%;
+    width: 0%;
+    background-color: rgb(42, 37, 61);
+    transition: 0.6s;  
+}  */
+
+ /* .ativa{
+    width: 60%;
+} */
+
+/* .itens-ul-mobile li{
+    list-style: none;
+    padding: 20px 20px; 
+    gap: 10px;
+    font-size: 20px;
+    letter-spacing: 2px;
+    text-align: center;
+    transition: 0.5s;
+}
+.itens-ul-mobile a{
+    text-decoration: none;
+    color: #d9e1e8;
+}
+
+.itens-ul-mobile li:hover{
+    background: #4a5992;
+    display: block;
+} */
+
+/* .open-btn:hover{
+    color: #2c9a5c;
+}
+.close-btn:hover{
+    color: #b70909;
+    transition: 0.5;
+}
+.open-btn,
+.close-btn{
+    font-size: 25px;
+    background: none;
+    border: none;
+    color: #d9e1e8;
+    cursor: pointer;
+    padding: 20px 20px;  
+} */
+/* display: none; */
